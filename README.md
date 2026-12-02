@@ -9,7 +9,7 @@ Official reproduction scripts, evaluation protocols, and unified eight-seed resu
 
 ## Overview
 
-Unsupervised dynamic graph link-prediction detectors predominantly rely on standard inner-product decoding $s_{\mathrm{IP}}(e) = \mathbf{z}_u^\top \mathbf{z}_v = P_e c_e$ to rank anomalous host authentications. Under a strict hourly SOC investigation budget ($\text{Top-}K$/h), signed cosine similarity causes **radial sign reversal** across $c_e = 0$ ($\partial A_{\mathrm{IP}} / \partial P_e = -c_e$), allowing active cross-cluster benign hub edges ($c_e < 0$, large $P_e = \|\mathbf{z}_u\|_2 \|\mathbf{z}_v\|_2$) to crowd out genuine lateral movement from scarce alert slots.
+Unsupervised dynamic graph link-prediction detectors predominantly rely on standard inner-product decoding $`s_{\mathrm{IP}}(e) = \mathbf{z}_u^\top \mathbf{z}_v = P_e c_e`$ to rank anomalous host authentications. Under a strict hourly SOC investigation budget (`Top-K/h`), signed cosine similarity causes **radial sign reversal** across $`c_e = 0`$ ($`\partial A_{\mathrm{IP}} / \partial P_e = -c_e`$), allowing active cross-cluster benign hub edges ($`c_e < 0`$, large $`P_e = \lVert \mathbf{z}_u \rVert_2 \lVert \mathbf{z}_v \rVert_2`$) to crowd out genuine lateral movement from scarce alert slots.
 
 Without modifying or retraining upstream spatiotemporal encoders, we evaluate the **Generalized Non-Negative Rescoring Spectrum** on frozen causal replay representations:
 
@@ -17,10 +17,10 @@ $$
 s_\gamma(e) = P_e \left(\frac{1 + c_e}{2}\right)^\gamma, \quad \gamma \ge 0,
 $$
 
-and adopt the parameter-free, equal-log-elasticity setting ($\gamma = 1$):
+and adopt the parameter-free, equal-log-elasticity setting ($`\gamma = 1`$):
 
 $$
-s_1(e) = P_e \frac{1 + c_e}{2} = \frac{1}{2}\left(\|\mathbf{z}_u\|_2 \|\mathbf{z}_v\|_2 + \mathbf{z}_u^\top \mathbf{z}_v\right)
+s_1(e) = P_e \frac{1 + c_e}{2} = \frac{1}{2}\left(\lVert \mathbf{z}_u \rVert_2 \lVert \mathbf{z}_v \rVert_2 + \mathbf{z}_u^\top \mathbf{z}_v\right)
 $$
 
 as a label-free drop-in replacement.
