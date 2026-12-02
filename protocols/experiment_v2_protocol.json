@@ -1,0 +1,29 @@
+{
+  "name": "ten_day_graph_information_pilot",
+  "frozen_before_model_comparison": true,
+  "end_exclusive": 864000,
+  "target": "cross-host LogOn; all protocols, outcomes and account types",
+  "warmup": [0, 21600],
+  "train": [21600, 86400],
+  "calibration": [86400, 129600],
+  "previously_explored": [129600, 259200],
+  "later_period_test": [259200, 864000],
+  "graph_window_seconds": 3600,
+  "graph_refresh_seconds": 60,
+  "implementation_refinement_before_training": "Minute snapshots bound repeated graph-query cost; all graph controls use the same snapshot. Event timestamps inside the snapshot retain 1-second resolution.",
+  "graph_context": "For b=floor(t/60)*60, prior cross-host LogOn events in [b-3600,b); no event at or after b is visible in graph queries at t.",
+  "models": ["history_if", "degree_if", "unordered_graph_if", "ordered_graph_if"],
+  "forest_trees": 64,
+  "forest_sample_size": 256,
+  "training_event_sample": 100000,
+  "seed": 20261111,
+  "calibration_alert_budgets": [0.001, 0.0001],
+  "label_policy": "Only unique audited event matches are positives; unmatched labels are disclosed; ambiguous matched rows are excluded from evaluation, not automatically negative.",
+  "primary_comparison": "ordered versus unordered graph, with degree-only control and identical prior local/history inputs",
+  "limitations": [
+    "Graph statistics with a fixed detector, not a trained GNN or a reproduction of EULER/Jbeil.",
+    "Later period is temporally separate but from the same network and redteam campaign; not cross-organization or independent-campaign generalization.",
+    "Added features also change Isolation Forest partitions; performance differences alone do not establish a causal mechanism.",
+    "Model choices informed by the first three-day pilot; no later-period tuning in this run."
+  ]
+}

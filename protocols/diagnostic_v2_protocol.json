@@ -1,0 +1,32 @@
+{
+  "scope": "Ten-day developmental diagnostic; not a full LANL paper replication",
+  "data_root": "outputs/diagnostic_v2/data",
+  "output": "outputs/diagnostic_v2/runs",
+  "initialization_reference": "outputs/diagnostic_v2/data/all_3600",
+  "initialization_amendment": "Align initialization RNG across views to the original all-protocol hourly loader. All six earlier NTLM-hourly runs and one interrupted all-protocol-half-hour run retained under archive_rng_coupled; rerun the affected views without changing model/loss/budget. This amendment fixes random-stream coupling, not test-metric tuning.",
+  "views": ["all_3600", "ntlm_3600", "all_1800", "ntlm_1800"],
+  "seeds": [20261111, 20261112, 20261113],
+  "max_epochs": 12,
+  "patience": 3,
+  "primary_budgets": [0.001, 0.0001],
+  "variants": ["euler_gcn", "euler_gru", "argus_full", "argus_bce"],
+  "grid_variants": ["euler_gcn", "euler_gru"],
+  "model_settings": {"euler_lr": 0.005, "euler_negative_ratio": 10, "argus_lr": 0.01, "argus_negative_ratio": 1},
+  "train": [0, 140220],
+  "calibration": [140220, 147600],
+  "test": [147600, 864000],
+  "precommitted_rules": [
+    "No architecture, loss implementation, optimizer or epoch-cap tuning using these test results",
+    "Three seeds per cell; report every seed, mean and sample standard deviation; no best-seed selection",
+    "Argus AP/BCE run on all-protocol hourly view only; Euler runs on all four views",
+    "Pair-window alerts per clock hour are primary; event-budget results separately show random-tie expectation",
+    "Test-label-based fixed-background-rate curves are retrospective diagnostics, not deployed thresholds",
+    "Calibration-only thresholds are applied without retuning to every test hour",
+    "S1/S2/S3 use both train-fixed and strict pre-event history; S4 is an overlapping training-activity tag",
+    "All-protocol Euler has no explicit protocol feature; gains cannot establish protocol-transition learning",
+    "Common NTLM event-population AP is reported to separate input graph changes from test-population changes",
+    "If fixed-train S1/S2 have zero attacks, those recall cells remain undefined, never reported as zero performance",
+    "AP/BCE changes do not by themselves establish proxy-target mismatch; inspect real S2 background separation",
+    "Four attack sources and repeated events are not independent campaigns; no event-iid significance claim"
+  ]
+}

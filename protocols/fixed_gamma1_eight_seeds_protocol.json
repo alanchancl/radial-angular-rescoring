@@ -1,0 +1,513 @@
+{
+  "date": "2026-11-24",
+  "families": {
+    "argus_ip": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "euler_gcn": [
+      20261111,
+      20261112,
+      20261113,
+      20261114,
+      20261115,
+      20261116,
+      20261117,
+      20261118
+    ],
+    "euler_gru": [
+      20261111,
+      20261112,
+      20261113,
+      20261114,
+      20261115,
+      20261116,
+      20261117,
+      20261118
+    ],
+    "sage_gru": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "evolvegcn_o": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "gat_gru": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "argus_pairmlp": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ]
+  },
+  "new_runs": [
+    [
+      "argus_ip",
+      106
+    ],
+    [
+      "argus_ip",
+      107
+    ],
+    [
+      "argus_ip",
+      108
+    ],
+    [
+      "euler_gcn",
+      20261116
+    ],
+    [
+      "euler_gcn",
+      20261117
+    ],
+    [
+      "euler_gcn",
+      20261118
+    ],
+    [
+      "sage_gru",
+      106
+    ],
+    [
+      "sage_gru",
+      107
+    ],
+    [
+      "sage_gru",
+      108
+    ],
+    [
+      "evolvegcn_o",
+      106
+    ],
+    [
+      "evolvegcn_o",
+      107
+    ],
+    [
+      "evolvegcn_o",
+      108
+    ],
+    [
+      "gat_gru",
+      106
+    ],
+    [
+      "gat_gru",
+      107
+    ],
+    [
+      "gat_gru",
+      108
+    ],
+    [
+      "argus_pairmlp",
+      106
+    ],
+    [
+      "argus_pairmlp",
+      107
+    ],
+    [
+      "argus_pairmlp",
+      108
+    ]
+  ],
+  "old_checkpoints": [
+    {
+      "family": "argus_ip",
+      "seed": 101,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_ip_101",
+      "checkpoint": "outputs/frozen_blind_v1/development/runs/baseline_101/epoch_05.pt",
+      "checkpoint_sha256": "45e2b8dcc52568d3a1f825bb5fee80e3134f1ebe42b9e8467d481b1e2d0a66e2",
+      "metrics_sha256": "a6e1dedf7d9b45baa23319bdfe0507281a96c03cae6145e109341a6cff43bf51",
+      "paired_sha256": "3d5787335f25417fc5784a40b4d514ff6e0df5fa86f86b2dd6bea06cdfba74bb"
+    },
+    {
+      "family": "argus_ip",
+      "seed": 102,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_ip_102",
+      "checkpoint": "outputs/frozen_blind_v1/development/runs/baseline_102/epoch_06.pt",
+      "checkpoint_sha256": "588a031ea280a38156d4a83959ddb1e63e6d8739926e8838c3710618c7aa08f2",
+      "metrics_sha256": "5452e472379cbec17a146102b15c10c90c3a339c76a918bc5aa1809b873c4aea",
+      "paired_sha256": "0cfc7639f4f0b6181eb2645eade3e66d952e97f6348be53f6f34b00ee077398f"
+    },
+    {
+      "family": "argus_ip",
+      "seed": 103,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_ip_103",
+      "checkpoint": "outputs/frozen_blind_v1/development/runs/baseline_103/epoch_06.pt",
+      "checkpoint_sha256": "4becbda6a83f8f862b7af6fb60dfd17c6015b230907d70f9af93dcc53f2e9a6d",
+      "metrics_sha256": "34f46df365dbd0c02565b467f11ceba593f8ff4e291a7af937d193c1a8190daf",
+      "paired_sha256": "cfd99606ac08e30f2b28d76fcef85e77bee1983d8594e17f4852f0927eb99f9c"
+    },
+    {
+      "family": "argus_ip",
+      "seed": 104,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_ip_104",
+      "checkpoint": "outputs/frozen_blind_v1/development/runs/baseline_104/epoch_05.pt",
+      "checkpoint_sha256": "db4fa19209e19cf5245316947df91cb9666b3fcceced5031b449b40e24458b68",
+      "metrics_sha256": "b837159ac53cfd47daaf10c22f61f8a4dce2171951d62492f631b7ee7deda055",
+      "paired_sha256": "31cdbbefe1b490e1d53451007e03c20a9775108eb178791e0fc305e6366c34d4"
+    },
+    {
+      "family": "argus_ip",
+      "seed": 105,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_ip_105",
+      "checkpoint": "outputs/frozen_blind_v1/development/runs/baseline_105/epoch_04.pt",
+      "checkpoint_sha256": "0dba5bfe3fba60d8835afb60f15c8138110a19dbfcf1f2feec082455aebfcaf5",
+      "metrics_sha256": "f1426ed8b7f598cf7d95b7323ac4c3e92ea1fefd9ff1851bd89f7f8ffd457c9a",
+      "paired_sha256": "4dae0c69c87180d6e0c2f8974dda080b3adce00eec586f32aca180002b6d0f64"
+    },
+    {
+      "family": "euler_gcn",
+      "seed": 20261111,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gcn_20261111",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gcn_20261111/model.pt",
+      "checkpoint_sha256": "49e36e12920d77f44fc489aec25fe08b25b6a6229592300a45d018598bfca65c",
+      "metrics_sha256": "8cffab037c05c20020bac0f8baa8328c2ce30de1122b245f4f02f1064e334b25",
+      "paired_sha256": "6cc8ab5b6a74e9a49315250579706eb46908cd14649c8f33cf0eeb78298e6aa8"
+    },
+    {
+      "family": "euler_gcn",
+      "seed": 20261112,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gcn_20261112",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gcn_20261112/model.pt",
+      "checkpoint_sha256": "6ff0c044688300cc724bce7b911f272dbaa7fcc637fdaa93ae7f7662a2953222",
+      "metrics_sha256": "6c8069d31e91f48be2265c12facfcc10887ed1bb59dd86c3896f386adf71319e",
+      "paired_sha256": "02047913f3e4ba92947cb769db5ef306ebf4b607f6b8fd2f279f8dc2fac98dc9"
+    },
+    {
+      "family": "euler_gcn",
+      "seed": 20261113,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gcn_20261113",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gcn_20261113/model.pt",
+      "checkpoint_sha256": "c615867522ca6565d9e39ecc4416dec81c43f4034cf3ceca5e8fd4b9fd6002f3",
+      "metrics_sha256": "fcce93b7849c0cbf7f81ad9c65d622f66bf421f124cfa9cd3f0549b6c8c1b7e7",
+      "paired_sha256": "c02c49e42427a10937f2934cd6aa4d823e5e706f9a273803b7e1bd4693f7136c"
+    },
+    {
+      "family": "euler_gcn",
+      "seed": 20261114,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gcn_20261114",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/euler_gcn_20261114/model.pt",
+      "checkpoint_sha256": "b2310b52edc54c76c99ec8011d91a00bb0e46189f06c379bf18736315831cfa5",
+      "metrics_sha256": "be32bd35e121c9872a1a26348b535bbf5c1320c66a26542709e5c7e4acbddf46",
+      "paired_sha256": "cea2796af5c72e12d678fce988e0dc014b007a350a1707dcdf98e1fa5f231c53"
+    },
+    {
+      "family": "euler_gcn",
+      "seed": 20261115,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gcn_20261115",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/euler_gcn_20261115/model.pt",
+      "checkpoint_sha256": "135087b512bfd7b482fc5f5b2d1ff70e07fb62245f283e84c7255aebb6152120",
+      "metrics_sha256": "0f87de0e9fff6963e4d20424bc2be02dc6f29aa6e8155ad51abe7185dc84196b",
+      "paired_sha256": "f96b06ece4a14a21ee0405e530c9e0b8af21ae509b2111737d47a22d4c10003f"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261111,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gru_20261111",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gru_20261111/model.pt",
+      "checkpoint_sha256": "c1c071d725e76b60699d1d7f896bdf422a477284d2c7f495456300bce520e0bf",
+      "metrics_sha256": "daf1ab3c6f9e1da6e6933d5a1ce6e1b720284bf20c21581edb74e71a25b9320c",
+      "paired_sha256": "94170e57bc34193fc15871decd4ef6d6cdf5407f6f44833ced8821d92bbd89f2"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261112,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gru_20261112",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gru_20261112/model.pt",
+      "checkpoint_sha256": "b971cadfc69fba8aa23e3a524282814ee7b7eb17efd9b86cf8744bc6f64a62d8",
+      "metrics_sha256": "f0f6a2456a37f6e9e07a036c9d5254148f9d512f9b12384bdbd67a481ba69a1d",
+      "paired_sha256": "44ad7c4e5a0affc2dce1ce253e8a225ebad828a268eefeba294f81417de66592"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261113,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gru_20261113",
+      "checkpoint": "outputs/boundary_405h/runs/boundary/euler_gru_20261113/model.pt",
+      "checkpoint_sha256": "a86501125bf13d2096a49360f8ac0519bdfa3376ad0fc725d1122e6271dcca7e",
+      "metrics_sha256": "95a7ec312c4f9344e54b0aa9fbd6405a7194f85d3e58559f1df9e6f6c04ebd9e",
+      "paired_sha256": "9ce111935f7891c6f130ae4b21a7032859ca1c14ebdad2cb95786ab4cd2cbf27"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261114,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gru_20261114",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/euler_gru_20261114/model.pt",
+      "checkpoint_sha256": "349b62b32c7303ea117ee76e69f18fbe122ada2465555b2ad4bf29d60e024c1c",
+      "metrics_sha256": "15e6e4b055f77bd92311c17f0a3c6475345ff1ea27be41fd118c1c948fba5c49",
+      "paired_sha256": "07e243b94c90acd1fe971c32f26899561c173722b86060639890a4b05bccbe4b"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261115,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/euler_gru_20261115",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/euler_gru_20261115/model.pt",
+      "checkpoint_sha256": "09e3a0eae75874ed33ff71a65a50e2bd64cb9bdb4a98b4668b8eb89ac5435908",
+      "metrics_sha256": "8ad75ed007cef6dbe9b9fbdd290ecdc9ab2418bcbf5caf2c6000a648e1e59828",
+      "paired_sha256": "3d4290a8490965d991cf5e99fcf7152eef848687a7fcbf715694febae4faa7cd"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261116,
+      "audit": "outputs/euler_gru_eight_seeds_v1/audit/euler_gru_20261116",
+      "checkpoint": "outputs/euler_gru_eight_seeds_v1/runs/euler_gru_20261116/model.pt",
+      "checkpoint_sha256": "2663014b74c11070a9c5edbc9e1b020e93dc1f8b0666bc796cc28e8b1e6349de",
+      "metrics_sha256": "0fe9fae5ccb87688f896d13bd010fb0bc45067b9ac913918409e3e49771553b5",
+      "paired_sha256": "3982d055e906e2c31125c76b0961f1d1ed4194facd5ac655dcaea877370b6234"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261117,
+      "audit": "outputs/euler_gru_eight_seeds_v1/audit/euler_gru_20261117",
+      "checkpoint": "outputs/euler_gru_eight_seeds_v1/runs/euler_gru_20261117/model.pt",
+      "checkpoint_sha256": "97309004372167a1db5a381222eb715c165833768b64f7f50b957a0eadf5eb28",
+      "metrics_sha256": "fcdbd2bc473d57b34aeea4d898165456397c9fdeb34a386f1f76a117edaaf81d",
+      "paired_sha256": "0d9bec8442760ef32cfda22a10297ed1547bfc34e9fff3440c461b58e5782eb0"
+    },
+    {
+      "family": "euler_gru",
+      "seed": 20261118,
+      "audit": "outputs/euler_gru_eight_seeds_v1/audit/euler_gru_20261118",
+      "checkpoint": "outputs/euler_gru_eight_seeds_v1/runs/euler_gru_20261118/model.pt",
+      "checkpoint_sha256": "c18bdf8e5571f3c1edc9be5a5adcc00fba49812b31ab33f0c44de9346adb8f8a",
+      "metrics_sha256": "82e752a5c5fa6f4ca550fdd446479552bafb7855eb7c6f436282ecb5328f763b",
+      "paired_sha256": "c9c6faaf7032aa7c6664a9c5595f1f69ed9176ddf645bc88b44d7b578f6a6b0d"
+    },
+    {
+      "family": "sage_gru",
+      "seed": 101,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/sage_gru_101",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/sage_gru_101/epoch_05.pt",
+      "checkpoint_sha256": "bc2e82aa6e0a0582d911feda75bbf1d893fedab5105ea591d46404fc2a789c4a",
+      "metrics_sha256": "f01594f5ed8bda92f26f2487b4c78c839f87c92b54d8b5d68cf8bfd0e4dbb548",
+      "paired_sha256": "59130c30ebd3abd7b340cf69c61e3f059b78f84afc56924992f828f1dd2da45e"
+    },
+    {
+      "family": "sage_gru",
+      "seed": 102,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/sage_gru_102",
+      "checkpoint": "outputs/geometry_followup_v1/new_lanl/runs/sage_gru_102/epoch_06.pt",
+      "checkpoint_sha256": "d15695e60db9652531b8cfa6aa08342f5ac81a7c9fbabb9cc0fa3c993adeeafa",
+      "metrics_sha256": "1cc47fbc7abb94b2b274a026ac3569502be2609a6ad6b27d8042dc0cc54735ad",
+      "paired_sha256": "4d5551466ccaf20f0995628734571e47db8cff1339b5c15f67c68355b7593d57"
+    },
+    {
+      "family": "sage_gru",
+      "seed": 103,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/sage_gru_103",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/sage_gru_103/epoch_10.pt",
+      "checkpoint_sha256": "c5a5b828f119e0b28c4ae83979d7a1eab6cc7d372d6dab7ab3940246c155bfd1",
+      "metrics_sha256": "e37357fc6783879fc960d9d4c27512c5715a0aee11e129a2a1735b6c9773e883",
+      "paired_sha256": "5393fef1b84eb42b61c6d35a2e9be011f9d5d7046cff19376445e14c1ab3acba"
+    },
+    {
+      "family": "sage_gru",
+      "seed": 104,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/sage_gru_104",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/sage_gru_104/epoch_05.pt",
+      "checkpoint_sha256": "8026e50f39120b9769b034ca2306ae3d90118d2a527247edb63e26dc424a2cc4",
+      "metrics_sha256": "828c016e8ea3c804c2f6586cf104a44b850f97d34f5fe04d2a0cb011f8450693",
+      "paired_sha256": "1ea981c832928ac811751625b5f97355ee8d296cb7098d031a3ea58711059993"
+    },
+    {
+      "family": "sage_gru",
+      "seed": 105,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/sage_gru_105",
+      "checkpoint": "outputs/geometry_followup_v1/new_lanl/runs/sage_gru_105/epoch_07.pt",
+      "checkpoint_sha256": "63cbc22eeb5be0e7fecc514ebcf30f7a0625166b4894fae7edb837c146a79414",
+      "metrics_sha256": "4b881e6e73f462be623d1b0bc367786826a7dcba3f9d5e09fc409ba984929b10",
+      "paired_sha256": "c14fd7bc2eabdbcd163e2bae6e6cc7de46ed1b8002aa0e9fac9790d53a84cd14"
+    },
+    {
+      "family": "evolvegcn_o",
+      "seed": 101,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/evolvegcn_o_101",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/evolvegcn_o_101/epoch_02.pt",
+      "checkpoint_sha256": "72f565c869eee1937bd0ce10baf5da223997e28787616124c3cb3dfb983c7f6a",
+      "metrics_sha256": "6aaea8bf6405b645190baab4af7fac6d7507dc465d4a5ef7cac4e666bc250679",
+      "paired_sha256": "2e15464f6e893fd4879b88ebf1690b2c1e2c4872be176ede326eb6fb82c951de"
+    },
+    {
+      "family": "evolvegcn_o",
+      "seed": 102,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/evolvegcn_o_102",
+      "checkpoint": "outputs/geometry_followup_v1/new_lanl/runs/evolvegcn_o_102/epoch_08.pt",
+      "checkpoint_sha256": "a8221e443fc6e0ee2e11caa4a32cb1ffa8b8e1b8ed8fe0dc7417fe4f4bf33452",
+      "metrics_sha256": "54c938a37d37f188a4a9cdfa1f6937e72277b571f264c7f1f817af0b00b4196a",
+      "paired_sha256": "da23c22ee9ee8d7d42f5454978ce17e8ab357dfb4f2824f73ad70616fff46fab"
+    },
+    {
+      "family": "evolvegcn_o",
+      "seed": 103,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/evolvegcn_o_103",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/evolvegcn_o_103/epoch_02.pt",
+      "checkpoint_sha256": "b0d2ffbf2ddef54bf249e087554be1f942267b258c71d54df11e03891c093c61",
+      "metrics_sha256": "30ffeae23247d1af0ea1750931a27e0d4773402e69c3d84304a86079a8e4086a",
+      "paired_sha256": "1e60013b75f7f975b72e9f7a0bf6e4fa7cdae63d32155ca5745dab820d398d16"
+    },
+    {
+      "family": "evolvegcn_o",
+      "seed": 104,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/evolvegcn_o_104",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/evolvegcn_o_104/epoch_02.pt",
+      "checkpoint_sha256": "93acd3716c59669318672a4b5748c2724ec4bd34218ef812de03f6db4875ea7b",
+      "metrics_sha256": "18c6c77c2724a1bd388b90b234691c4930130d28e5d50dd3d89643bc5ba1be42",
+      "paired_sha256": "ec61bf1070bb3dcc6ef74b27a54c49d7bb39055dff57288837c7d304d556ab96"
+    },
+    {
+      "family": "evolvegcn_o",
+      "seed": 105,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/evolvegcn_o_105",
+      "checkpoint": "outputs/geometry_followup_v1/new_lanl/runs/evolvegcn_o_105/epoch_03.pt",
+      "checkpoint_sha256": "62cc4d487b0393edd9eb1a9b53158da23609d94488626ec222e9278da2795016",
+      "metrics_sha256": "20bd91a63e3c3fa664a75d9b1c5d48b0abcb9937759be4bf9383173afb5066ce",
+      "paired_sha256": "c86921dc78c9954158aa3fdec5cffb1cddb985b3911f482b992d6326ff2a8c8d"
+    },
+    {
+      "family": "gat_gru",
+      "seed": 101,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/gat_gru_101",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/gat_gru_101/epoch_06.pt",
+      "checkpoint_sha256": "5c27c9c10df1cb7e72180220d3f240f8f6257e7e1850b59b0cbc3cf8872d7f26",
+      "metrics_sha256": "2fbb44d1efbdf7ad86654b1088f0082443f17260f7e515f29abe983b9f70b51b",
+      "paired_sha256": "eea8cfb395769652a039967a397b716bcf3c5166b6690fbbcf8a0d2de967f1fb"
+    },
+    {
+      "family": "gat_gru",
+      "seed": 102,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/gat_gru_102",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/gat_gru_102/epoch_05.pt",
+      "checkpoint_sha256": "da15c934c817667b541a7804237ff8c81b887cac5b024ad8c22bc929cfb0b12c",
+      "metrics_sha256": "045c4906e940bee3538f8ff98117dcc729f898a382f4c8deee03a1155a15443a",
+      "paired_sha256": "b04a99bb7f21ddb5870baba4d9f8c1c9440e1263af2d933649322caf91a424bc"
+    },
+    {
+      "family": "gat_gru",
+      "seed": 103,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/gat_gru_103",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/gat_gru_103/epoch_04.pt",
+      "checkpoint_sha256": "2dcb9459b22307c68e90453d818805887510cd43071b5c5e6e9c7859edf08ea1",
+      "metrics_sha256": "73f9bd7937ac3bfab5919d370a926d5aab8508a6972b8e919f6eab71c8a6905d",
+      "paired_sha256": "cbe534e6986ce127d01fbd51335dcdde33ce3ffb75d483ac1542342a99042ccc"
+    },
+    {
+      "family": "gat_gru",
+      "seed": 104,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/gat_gru_104",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/gat_gru_104/epoch_04.pt",
+      "checkpoint_sha256": "99a5dff97534bb9b5a3f572959b6ef5102e749cb88320de9e3fc5629c86ef6ae",
+      "metrics_sha256": "00cb3ffbc230c39ab2c26a52dbb145ba96580c4c984422d280f95b5ecf831465",
+      "paired_sha256": "aeeca7081c552ddfed9a3a4890411a29cb2abcd2a053b7767746f6bd4d5fa762"
+    },
+    {
+      "family": "gat_gru",
+      "seed": 105,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/gat_gru_105",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/gat_gru_105/epoch_05.pt",
+      "checkpoint_sha256": "4f43b6e3548c737dac789da948ac31180246cdae09114e7b6bab02571826fcfe",
+      "metrics_sha256": "d6a10b8acada45da4b54ad8e4a15e8548f34b3f8536b07f82f6f0c82dd96913f",
+      "paired_sha256": "954a6df0238c53303723591e48585f9152b8cde706d0db4f7575b370262e12f1"
+    },
+    {
+      "family": "argus_pairmlp",
+      "seed": 101,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_pairmlp_101",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/argus_pairmlp_101/epoch_03.pt",
+      "checkpoint_sha256": "370472691e3b67464f6156aa3d40720c3113951b68d319adb0683fba24959878",
+      "metrics_sha256": "37c8d632fb6ef630c4f27995ca75d71169cae219af716e91860af1650f854d34",
+      "paired_sha256": "e77896d1554f83e4d56ec9be9cbb0dba4a96e79a6a51d82a76885b72d34e8fca"
+    },
+    {
+      "family": "argus_pairmlp",
+      "seed": 102,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_pairmlp_102",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/argus_pairmlp_102/epoch_10.pt",
+      "checkpoint_sha256": "955d68380ece6d55440bff7e53635788841e1b714d666ac8e8124cb8c3a41e9c",
+      "metrics_sha256": "deeb580f6d31c01a205bfe02149bb51adbe04a04d316f0f7b12525b978154510",
+      "paired_sha256": "59be4e0fbec77cfbe739facd604b10e5ccce4d2ffc27c266d0a536bf9090efea"
+    },
+    {
+      "family": "argus_pairmlp",
+      "seed": 103,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_pairmlp_103",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/argus_pairmlp_103/epoch_04.pt",
+      "checkpoint_sha256": "3aa615d46a4d667e5759ddf113789e7408fc764218f779fa05c5552775fcc25d",
+      "metrics_sha256": "bac07475379bb71e19cb4b752ef4259159e1191ee6de0418e51eb82960b2ee09",
+      "paired_sha256": "75d0dc93e5de7881fae02da62c5b86f7b1da190ba084dc9c27d8202ef38676cf"
+    },
+    {
+      "family": "argus_pairmlp",
+      "seed": 104,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_pairmlp_104",
+      "checkpoint": "outputs/reviewer_architecture_v1/runs/argus_pairmlp_104/epoch_05.pt",
+      "checkpoint_sha256": "705bdf025982f24de5ff306814001cae363dcf8b30ee96da107a2e291b4b5751",
+      "metrics_sha256": "bd4067857d20ac6d90ff6fca24879a6d30087f58c95028da4589b2e66eff6862",
+      "paired_sha256": "e839ac04ca088142399fad3ec0ece831a54d091b64553554fa29503ba4d60d6e"
+    },
+    {
+      "family": "argus_pairmlp",
+      "seed": 105,
+      "audit": "outputs/fixed_gamma1_five_seeds_v1/audit/argus_pairmlp_105",
+      "checkpoint": "outputs/fixed_gamma1_five_seeds_v1/runs/argus_pairmlp_105/epoch_02.pt",
+      "checkpoint_sha256": "1ae77e772faa2fe676d8c8f695e2c53ec65b3c70771232bbbb4ae7f2864c9fb2",
+      "metrics_sha256": "ba6c3ed28c40e411b5c6e9591a3f1815836d5dfb668ea019e55616317fc0aa7f",
+      "paired_sha256": "8f39836d545eea19959a9165ed7749b8d15e59aa3f9ce231499bae885b7f4b10"
+    }
+  ],
+  "task": "Complete the seven-model fixed-gamma1 LANL development comparison to eight seeds each",
+  "dataset": "outputs/boundary_405h/data/all_3600",
+  "scores": [
+    "raw dot product",
+    "P*(1+c)/2"
+  ],
+  "K": 50,
+  "population": "7442306 candidate pair-hours;316 attack events;240 attack pair-hours;199 test windows",
+  "training": "Original per-family optimizer, features, masks, negative ratios, epoch caps and validation AUC+AP selection. No new hyperparameter search.",
+  "argus": "Baseline branch of run_frozen_blind.train_pair, with the unrelated scale model omitted. Verify original seed101 initialization, first update, loss, sampling hashes and validation before new runs.",
+  "adapters": "Unmodified reviewer_architecture.train; compare negative-sampling hashes with the new Argus baseline of the same seed",
+  "euler": "Unmodified run_argus_pilot.py, Adam0.005, negative ratio10, max12, patience3",
+  "reporting": "Every predeclared seed included. Sample SD ddof1; event-count paired wins/ties/losses; same checkpoint and candidates for IP/gamma1.",
+  "source_hashes": {
+    "run_frozen_blind.py": "dfce8085cbb576cec4e5eb2bc55a8a6be1d853535237ac090ce0f50598a1a0ce",
+    "reviewer_architecture.py": "c47bc496a4a9929b6c06023762bff01ef964a4ed32895fba5db352ffeb9e0ce4",
+    "run_argus_pilot.py": "918d28ebe803480fdd86658d5da382bac22204c3572dee9091f1f8710498aa06",
+    "geometry_followup_cache.py": "f4d47d2a4030115a7d616c0db9c1487cd4d2f44262faf62d82f00937835b14b0",
+    "audit_fixed_gamma1.py": "9649d6fe3e0de52eff39d9061790a975addeec64794452d41f88d2ac38d675c1"
+  }
+}

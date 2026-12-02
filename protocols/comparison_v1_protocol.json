@@ -1,0 +1,32 @@
+{
+  "scope": "EULER 3-day NTLM window-edge development comparison; not confirmatory evidence",
+  "data": "outputs/euler_pilot_data",
+  "output": "outputs/euler_comparison_v1",
+  "data_sha256": "99e211c8b0fac6a4f79285c2665bbd7ffaea54861b1c6f9f5299ebf3572cbbac",
+  "seeds": [20261111, 20261112, 20261113],
+  "models": ["history_if", "gcn", "gcn_gru"],
+  "graph_training": {"max_epochs": 30, "patience": 5, "lr": 0.005, "threads": 4, "paired_rng": true},
+  "history_if": {"n_estimators": 200, "max_samples": 256, "fit_all_train_edges": true, "no_entity_ID_features": true},
+  "evaluation": {
+    "unit": "directed host pair per 1800-second window, partial final windows retained",
+    "primary_thresholds": "anomaly_score > quantile(calibration observed-edge anomaly scores, 1-q, method=higher); ties kept together",
+    "calibration_alert_budgets": [0.001, 0.0001],
+    "ranking": ["average_precision", "roc_auc"],
+    "record": ["TP", "background_alerts", "actual_test_background_alert_rate", "positive_edge_overlap"],
+    "author_synthetic_nonedge_threshold": "retain graph-run outputs, but not a common comparison threshold for history IF"
+  },
+  "controls": [
+    "same observed edges, labels, train/calibration/test time boundaries",
+    "same output dimension 16, GCN layers, edge weights, optimizer, early-stop criterion for graph models",
+    "same train masks, initial GCN parameters, per-epoch edge-dropout seeds and sampled nonedges for paired graph models",
+    "history features from current-window local counts and prior-window histories only; no later-window information",
+    "all three seeds reported; no winner selection or changes based on test labels"
+  ],
+  "limitations": [
+    "only 17 correlated redteam-positive window edges; same-organization transductive setting",
+    "GCN-only removes recurrence and GRU parameters simultaneously; not parameter-matched",
+    "history IF vs GCN changes both representation and detector objective, so not a causal attribution of graph benefit",
+    "current-window statistics include the candidate edge, consistent with EULER DETECT retrospective setting",
+    "all three-day results are development evidence already viewed in prior pilot"
+  ]
+}
